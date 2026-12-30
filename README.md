@@ -1,10 +1,12 @@
 # peaceful-retaliation
 
-**Find everyone you follow on X (Twitter) who doesn't follow you back — through your own logged-in browser. Zero API cost. Zero mutations. Report only.**
+Some accounts on X ask for a follow — the follow-for-follow grind — and then never follow back. It's been going viral on timelines: small accounts are finally calling them out instead of guessing.
 
-"Peaceful retaliation" because it doesn't auto-unfollow anyone. It makes a ranked list; you decide what to do, by hand.
+So I built a script (and an agent skill) to actually **check** my own list. Turned out quite a number of them exist.
 
-## Why this exists
+**This is a peaceful retaliation.** It doesn't auto-unfollow anyone — it finds everyone you follow who doesn't follow you back, makes a ranked list, and you decide what to do, by hand. Browser-only. Zero API cost. Zero mutations. Report only.
+
+## Why a browser script (and not an API)
 
 X's API lost its free tier in Feb 2026 (a one-off scan costs ~$0.5 in credits), and X blocks almost every "who follows whom" endpoint for plain browser sessions — the followers list returns a cryptic `400 Bad Authentication data` (error 215). The relationship endpoints (`friendships/lookup`, `friends/ids`, …) are gated the same way.
 
