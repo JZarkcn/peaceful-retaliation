@@ -46,6 +46,17 @@ The whole design degrades safely: if X changes its UI or localizes it, the tool 
 
 ## Usage
 
+### The simplest way: hand it to your agent
+
+This repo is built to be run **by an AI agent**, not just by hand. If your assistant has browser access (Hermes, Claude, or similar) and you have a logged-in X session, the simplest path is two steps:
+
+1. Paste this repo's link to your agent.
+2. Tell it: *"Read this repo and run a non-follower audit on my X account @your_handle."*
+
+The agent reads the README and the script, checks your environment (Node ≥20 + a logged-in browser over CDP — see Requirements), and runs the scan for you. There's nothing to install but Node; the tool is a single dependency-free file. It will never log in for you and never touches your credentials.
+
+### Or run it yourself
+
 ```bash
 git clone https://github.com/JZarkcn/peaceful-retaliation.git
 cd peaceful-retaliation
