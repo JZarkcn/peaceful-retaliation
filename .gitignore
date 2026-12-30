@@ -1,0 +1,10 @@
+# scan outputs, checkpoints & locale backup — never commit your follow graph
+data/
+
+# your personal keep-list (the repo ships keep.example.txt instead)
+keep.txt
+
+# misc
+node_modules/
+*.log
+.DS_Store

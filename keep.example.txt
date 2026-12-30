@@ -1,0 +1,12 @@
+# keep.txt — accounts to EXCLUDE from the non-follower candidate list.
+#
+# One @handle per line (the leading @ is optional).
+# Lines starting with # are comments and are ignored.
+#
+# Use this for friends, collaborators, brands, or anyone you deliberately
+# follow and never want flagged as a "non-follower".
+#
+# Example:
+#   @somefriend
+#   anotherhandle
+#   @abrandyoubelievein
